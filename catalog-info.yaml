@@ -6,10 +6,10 @@ metadata:
   annotations:
     github.com/project-slug: dl-rhdh-org/gh-test
     backstage.io/source-location: url:https://github.com/dl-rhdh-org/gh-test
-    # Same Jira stub project as GitLab Parasol — unlocks Overview Jira + scorecard cards
-    jira/project-key: PARASOL
-    # Optional: Image Registry tab (Quay UI); safe even if repo slug is demo-only
-    quay.io/repository-slug: parasol/parasol-insurance
+    quay.io/repository-slug: openshifttest/hello-openshift
+    backstage.io/kubernetes-id: parasol-demo
+    backstage.io/kubernetes-namespace: parasol-demo
+    argocd/app-name: parasol-demo-nginx
   tags:
     - parasol
     - github-actions
