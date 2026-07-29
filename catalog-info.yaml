@@ -1,0 +1,28 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gh-test
+  description: Parasol Insurance demo app (GitHub + Actions showcase)
+  annotations:
+    github.com/project-slug: dl-rhdh-org/gh-test
+    backstage.io/source-location: url:https://github.com/dl-rhdh-org/gh-test
+    # Same Jira stub project as GitLab Parasol — unlocks Overview Jira + scorecard cards
+    jira/project-key: PARASOL
+    # Optional: Image Registry tab (Quay UI); safe even if repo slug is demo-only
+    quay.io/repository-slug: parasol/parasol-insurance
+  tags:
+    - parasol
+    - github-actions
+    - demo
+  links:
+    - url: https://github.com/dl-rhdh-org/gh-test
+      title: GitHub Repository
+      icon: github
+    - url: https://github.com/dl-rhdh-org/gh-test/actions
+      title: GitHub Actions
+      icon: github
+spec:
+  type: service
+  lifecycle: experimental
+  owner: devteam1
+  system: parasol-insurance
